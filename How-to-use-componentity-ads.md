@@ -62,5 +62,6 @@ console.log('END AD: ----------------')
 // 	adsense @mymakarim end
 
 ```
-2. Specify your slots with 'componentity-ads-' prefix as following
-`<div id="copmponentity-ads-SLUGOFYOURSLOT"></div>`
+### 2. Specify your slots with 'componentity-ads-' prefix as following
+
+```<div id="copmponentity-ads-SLUGOFYOURSLOT"></div>```
