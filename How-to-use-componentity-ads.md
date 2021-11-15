@@ -64,4 +64,4 @@ console.log('END AD: ----------------')
 ```
 ### 2. Specify your slots with 'componentity-ads-' prefix as following
 
-```<div id="copmponentity-ads-SLUGOFYOURSLOT"></div>```
+```<div id="componentity-ads-SLUGOFYOURSLOT"></div>```
