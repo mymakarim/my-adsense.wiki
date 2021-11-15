@@ -1,9 +1,8 @@
 # Usage
 
 ### 1. Paste this script in the footer
-`// 	adsense @mymakarim start
-// 	console.log("START AD: ----------------");
 
+`<script type="text/javascript">
 const websitename = 'khabarnama.net';
 function createAdImage(src, href) {
 	let anchor = document.createElement('a');
