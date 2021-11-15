@@ -46,7 +46,7 @@ function createAdImage(src, href) {
 				if(adslot){
 					if(slot.name !== 'banner'){
 					adslot.innerHTML= `<div style="display: flex; justify-content: space-between;  align-items: center; margin-bottom: 10px; margin-top: 10px;">
-	<h6 style="font-weight: semibold; line-height:1; margin: 0;">
+	<h6 style="font-weight: semi-bold; line-height:1; margin: 0;">
 		تبلیغ
 	</h6>
 	<a style="font-size: 12px; text-decoration:underline;" href="https://api.whatsapp.com/send?phone=93749996550&text=salam,lets talk about ads in paikaftab" target="_blank">برای نشر تبلیغ تان اینجا کلیک کنید!</a>
