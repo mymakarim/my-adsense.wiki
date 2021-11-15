@@ -1,8 +1,7 @@
 # Usage
 
 ### 1. Paste this script in the footer
-`<script type="text/javascript">
-// 	adsense @mymakarim start
+`// 	adsense @mymakarim start
 // 	console.log("START AD: ----------------");
 
 const websitename = 'khabarnama.net';
