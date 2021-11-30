@@ -28,6 +28,8 @@ function createAdImage(src, href) {
 }).then(function (data) {
 // 	This is the JSON from our response
 	console.log("MAP PLACES FIND THE NAME OF WEBSITE THAT MATCHES AND PRINTOUT THE SLOTS");
+		
+				
 		data.map((item, i)=>{
 			let imagesrc = item.Image.url;
 			let ahref = item.href;
@@ -38,11 +40,11 @@ function createAdImage(src, href) {
 		GivenDate = new Date(GivenDate);
 
 		if(GivenDate >= CurrentDate && place.website.name===websitename){
-			console.log("IT IS NOT EXPIRED & IS KHABARNAMA");
-			console.log("MAP SLOTS and put them in adslots")
+// 			console.log("IT IS NOT EXPIRED & IS KHABARNAMA");
+// 			console.log("MAP SLOTS and put them in adslots")
 			place.slots.map((slot, index)=>{
 				console.log("SLOT NAME: ", "componentity-ads-"+slot.name)
-				let adslot = document.querySelector('#componentity-ads-'+slot.name);
+		let adslot = document.querySelector('#componentity-ads-'+slot.name);
 				if(adslot){
 					if(slot.name !== 'banner' && i == 0){
 					adslot.innerHTML= `<div style="display: flex; justify-content: space-between;  align-items: center; margin-bottom: 10px; margin-top: 10px;">
@@ -55,9 +57,9 @@ function createAdImage(src, href) {
 				}
 			})
 	}else{
-							console.log("EXPIRED OR IS NOT PAIKAFTAB.COM");
+// 							console.log("EXPIRED OR IS NOT PAIKAFTAB.COM");
 							console.log("WEBSITE NAME", place.website.name)
-			console.log("WEBSITENAME: ", websitename)
+// 			console.log("WEBSITENAME: ", websitename)
 							}})
 		})
 }).catch(function (err) {
@@ -69,6 +71,7 @@ function createAdImage(src, href) {
 
 // 	adsense @mymakarim end
 </script>
+
 ```
 ### 2. Specify your slots with 'componentity-ads-' prefix as following
 
