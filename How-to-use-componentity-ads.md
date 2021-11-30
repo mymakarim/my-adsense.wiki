@@ -28,7 +28,7 @@ function createAdImage(src, href) {
 }).then(function (data) {
 // 	This is the JSON from our response
 	console.log("MAP PLACES FIND THE NAME OF WEBSITE THAT MATCHES AND PRINTOUT THE SLOTS");
-		data.map((item)=>{
+		data.map((item, i)=>{
 			let imagesrc = item.Image.url;
 			let ahref = item.href;
 		
@@ -40,13 +40,13 @@ function createAdImage(src, href) {
 		if(GivenDate >= CurrentDate && place.website.name===websitename){
 			console.log("IT IS NOT EXPIRED & IS KHABARNAMA");
 			console.log("MAP SLOTS and put them in adslots")
-			place.slots.map((slot)=>{
+			place.slots.map((slot, index)=>{
 				console.log("SLOT NAME: ", "componentity-ads-"+slot.name)
 				let adslot = document.querySelector('#componentity-ads-'+slot.name);
 				if(adslot){
-					if(slot.name !== 'banner'){
+					if(slot.name !== 'banner' && i == 0){
 					adslot.innerHTML= `<div style="display: flex; justify-content: space-between;  align-items: center; margin-bottom: 10px; margin-top: 10px;">
-	<h6 style="font-weight: 700; line-height:1; margin: 0;">
+	<h6 style="font-weight: semibold; line-height:1; margin: 0;">
 		تبلیغ
 	</h6>
 	<a style="font-size: 12px; text-decoration:underline;" href="https://api.whatsapp.com/send?phone=93749996550&text=salam,lets talk about ads in paikaftab" target="_blank">برای نشر تبلیغ تان اینجا کلیک کنید!</a>
