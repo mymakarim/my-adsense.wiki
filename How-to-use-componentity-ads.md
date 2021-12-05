@@ -46,7 +46,7 @@ function createAdImage(src, href) {
 				console.log("SLOT NAME: ", "componentity-ads-"+slot.name)
 		let adslot = document.querySelector('#componentity-ads-'+slot.name);
 				if(adslot){
-					if(slot.name !== 'banner' && index == 0){
+					if(slot.name !== 'banner' && adslot.childElementCount === 0){
 					adslot.innerHTML= `<div style="display: flex; justify-content: space-between;  align-items: center; margin-bottom: 10px; margin-top: 10px;">
 	<h6 style="font-weight: semibold; line-height:1; margin: 0;">
 		تبلیغ
