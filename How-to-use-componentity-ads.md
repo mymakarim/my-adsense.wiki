@@ -18,6 +18,28 @@ function createAdImage(src, href) {
 	anchor.appendChild(el)
     return anchor;
 }
+			function createAdSlot(id) {
+	let div = document.createElement('div');
+	div.id = id
+	div.style="max-width:350px; margin: 0 auto;"
+	return div;
+}
+	
+	function insertAsNumber( element, parent, id){
+		if(parent){
+  if ( parent.children.length > 2 ){
+	  console.log("PARENT CHILDREN > 2: ELEMENT: ", element)
+   parent.insertBefore(element, parent.children[id]);
+ }
+ else parent.appendChild(element);
+			}
+		console.log("STILL LOGGING")
+}
+	
+var articleSelector = 'div.single_content';
+	insertAsNumber( createAdSlot('componentity-ads-innerone'), document.querySelector(articleSelector), 6);
+	insertAsNumber( createAdSlot('componentity-ads-innertwo'), document.querySelector(articleSelector), 12);
+
     fetch('https://componentity-ads.herokuapp.com/ads?websites.name='+websitename).then(function (response) {
 	// The API call was successful!
 	if (response.ok) {
