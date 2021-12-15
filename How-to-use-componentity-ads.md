@@ -85,8 +85,8 @@ function createAdSlot(id) {
 }
 	
 var articleSelector = '#articleid';
-	insertAsNumber( createAdSlot('pos-article-text-card-63829'), document.querySelector(articleSelector), 5);
-	insertAsNumber( createAdSlot('pos-article-display-card-63828'), document.querySelector(articleSelector), 8);
+	insertAsNumber( createAdSlot('componentity-ads-innerone'), document.querySelector(articleSelector), 5);
+	insertAsNumber( createAdSlot('componentity-ads-innertwo'), document.querySelector(articleSelector), 8);
 
 
 
