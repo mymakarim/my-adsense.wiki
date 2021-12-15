@@ -69,6 +69,27 @@ function createAdImage(src, href) {
 	
 		console.log("END AD: ----------------");
 
+function createAdSlot(id) {
+	let div = document.createElement('div');
+	div.id = id
+	return div;
+}
+	
+	function insertAsNumber( element, parent, id){
+  if ( parent.children.length > 2 ){
+	  console.log("PARENT CHILDREN > 2: ELEMENT: ", element)
+   parent.insertBefore(element, parent.children[id]);
+ }
+ else parent.appendChild(element);
+		console.log("STILL LOGGING")
+}
+	
+var articleSelector = '#articleid';
+	insertAsNumber( createAdSlot('pos-article-text-card-63829'), document.querySelector(articleSelector), 5);
+	insertAsNumber( createAdSlot('pos-article-display-card-63828'), document.querySelector(articleSelector), 8);
+
+
+
 // 	adsense @mymakarim end
 </script>
 
